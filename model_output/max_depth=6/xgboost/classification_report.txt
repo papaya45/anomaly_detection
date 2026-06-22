@@ -1,0 +1,14 @@
+                          precision    recall  f1-score   support
+
+                  BENIGN       1.00      1.00      1.00    260630
+                     Bot       0.61      0.99      0.75       393
+                    DDoS       1.00      1.00      1.00     25605
+             FTP-Patator       1.00      1.00      1.00      1588
+                PortScan       0.99      1.00      1.00     31786
+             SSH-Patator       1.00      1.00      1.00      1179
+Web Attack - Brute Force       0.77      0.62      0.69       302
+        Web Attack - XSS       0.43      0.70      0.53       130
+
+                accuracy                           1.00    321613
+               macro avg       0.85      0.91      0.87    321613
+            weighted avg       1.00      1.00      1.00    321613
